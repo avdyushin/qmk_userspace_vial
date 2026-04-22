@@ -2,6 +2,7 @@
     "userspace_version": "1.0",
     "build_targets": [
         ["preonic/rev3_drop", "vial"],
-        ["handwired/franky36", "vial"]
+        ["handwired/franky36", "vial"],
+        ["cidoo/qk61/v2", "via"]
     ]
 }
