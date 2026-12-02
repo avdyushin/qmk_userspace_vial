@@ -3,6 +3,9 @@
   "vendorId": "0x03A8",
   "productId": "0xA649",
   "lighting": "qmk_rgblight",
+  "vial": {
+      "midi": "basic"
+  },
   "matrix": {
     "rows": 10,
     "cols": 6

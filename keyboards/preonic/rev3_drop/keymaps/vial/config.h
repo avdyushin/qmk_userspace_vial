@@ -23,3 +23,5 @@
 #define BOTH_SHIFTS_TURNS_ON_CAPS_WORD
 #define IS_COMMAND() (get_mods() == MOD_MASK_CTRL)
 #define DYNAMIC_KEYMAP_LAYER_COUNT 5
+
+#define MIDI_BASIC

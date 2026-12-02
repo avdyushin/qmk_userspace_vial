@@ -3,3 +3,4 @@ VIA_ENABLE = yes
 VIAL_ENABLE = yes
 LTO_ENABLE = yes
 CAPS_WORD_ENABLE = yes
+MIDI_ENABLE = yes
